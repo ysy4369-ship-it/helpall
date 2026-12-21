@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/ysy4369-ship-it/helpall/main/HelpAll-v0.3.0.apk",
-  "sha256": "eefe701c88deb3fc4aed490e913c977345fbc19f8000053ea3a5596a1ae324ec",
-  "notes": "HelpAll 최초 통합 버전"
+  "versionCode": 4,
+  "versionName": "0.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/ysy4369-ship-it/helpall/main/HelpAll-v0.4.0.apk",
+  "sha256": "c66f3c182e736155affb2b97f55b1a820313b167204838e5156ddd38ade84d52",
+  "notes": "위젯 전용 모드 및 위젯 위치에서 웹·HTML 편집 기능. 이동형 웹 창 제거."
 }
