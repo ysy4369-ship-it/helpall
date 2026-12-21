@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/ysy4369-ship-it/helpall/main/HelpAll-v0.4.0.apk",
-  "sha256": "c66f3c182e736155affb2b97f55b1a820313b167204838e5156ddd38ade84d52",
-  "notes": "위젯 전용 모드 및 위젯 위치에서 웹·HTML 편집 기능. 이동형 웹 창 제거."
+  "versionCode": 6,
+  "versionName": "0.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/ysy4369-ship-it/helpall/main/HelpAll-v0.5.0.apk",
+  "sha256": "827f7b3439d3a57fd4541bd2ae465d6932c5d0bd2511b7f5c3d0a085bf7e3de7",
+  "notes": "작업 환경 프리셋: 설치된 앱 + HTML 또는 웹페이지 분할 실행, 프리셋 전용 홈 화면 위젯"
 }
